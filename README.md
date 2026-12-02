@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35723994/README.md)
+[README.md](https://github.com/user-attachments/files/35724467/README.md)
 # Enock Ouro — Personal Portfolio
 
 A responsive personal portfolio website built with HTML, CSS and JavaScript.
