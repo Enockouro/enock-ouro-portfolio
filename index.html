@@ -54,42 +54,4 @@
 <section class="contact section" id="contact"><div class="container contact-panel"><div><p class="eyebrow">LET'S CONNECT</p><h2>Have an idea or<br><em>opportunity in mind?</em></h2><p>I'm open to professional conversations, technology projects and opportunities to learn and contribute. Reach out by email.</p><p class="contact-email"><a href="mailto:enockouro@gmail.com">enockouro@gmail.com</a></p></div><a class="button button-primary contact-button" href="mailto:enockouro@gmail.com?subject=Professional%20enquiry">Send me an email <span>↗</span></a></div></section>
 </main>
 <footer class="footer"><div class="container footer-main"><a class="brand" href="#home"><span class="brand-mark">EO</span><span class="brand-copy"><strong>ENOCK <span>OURO</span></strong><small>IT PROFESSIONAL · DATA ANALYST</small></span></a><p>Curiosity. Technology. Continuous growth.</p><a href="#home" class="back-top">Back to top ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> Enock Ouro. All rights reserved.</span><span>Built with purpose <b>✳</b></span></div></footer>
-<script src="script.js"></script>
 </body></html>
-# Enock Ouro — Personal Portfolio
-
-A responsive personal portfolio website built with HTML, CSS and JavaScript.
-
-## Run locally
-Open `index.html` in a browser.
-
-## Publish with GitHub Pages
-1. Create a public repository on GitHub (for example, `enock-ouro-portfolio`).
-2. Upload `index.html`, `style.css`, `script.js`, and this README to the repository root.
-3. Go to **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select `main` and `/ (root)`, then Save.
-
-## Privacy
-This public portfolio intentionally excludes the national ID number, date of birth, postal address and referees' personal contact details. The supplied professional email is displayed as the contact method.
-
-## Before publishing
-Review all dates and descriptions for accuracy. Add project screenshots, GitHub links and a professional profile photo only if you want them public.
-
-const toggle = document.querySelector(".menu-toggle");
-const links = document.querySelector(".nav-links");
-
-toggle.addEventListener("click", () => {
-  const isOpen = links.classList.toggle("open");
-  toggle.setAttribute("aria-expanded", String(isOpen));
-  toggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
-});
-
-document.querySelectorAll(".nav-links a").forEach((link) => {
-  link.addEventListener("click", () => {
-    links.classList.remove("open");
-    toggle.setAttribute("aria-expanded", "false");
-  });
-});
-
-document.getElementById("year").textContent = new Date().getFullYear();
